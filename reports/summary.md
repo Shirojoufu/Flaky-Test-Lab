@@ -1,15 +1,15 @@
 # Flaky test report
 
-**Runs analysed:** 8 (8 on main, 0 from pull requests) · **Tests tracked:** 63 · **Flaky:** 10 (🔴 1 critical, 🟠 4 high, 🟡 5 medium, ⚪ 0 low) · **Consistently failing:** 3 · **Fixed flakes:** 0
+**Runs analysed:** 333 (331 on main, 2 from pull requests) · **Tests tracked:** 63 · **Flaky:** 25 (🔴 18 critical, 🟠 2 high, 🟡 1 medium, ⚪ 4 low) · **Consistently failing:** 2 · **Fixed flakes:** 0
 
 ## This run
 
-main · commit `2fc446b` · Note detector version on its pin
+main (merge of #1) · commit `117bb77` · Bump the flaky test detector to v0.2.0 (#1)
 
 | Test | Verdict | Severity | Message |
 | --- | --- | --- | --- |
-| `tests.test_bank.test_concurrent_deposits_are_not_lost [UTC]` | ⚠️ known flaky: failed on code where it has also passed | 🟠 high | assert 52 == 400  +  where 52 = <lab.bank.Account object at 0x7f0d042e4830>.balance |
-| `tests.test_service.test_call_right_after_start [UTC]` | 🔁 flaky: failed, then passed on retry | 🟠 high | ConnectionRefusedError: [Errno 111] Connection refused |
+| `tests.test_service.test_call_right_after_start [UTC]` | 🔁 flaky: failed, then passed on retry | 🔴 critical | ConnectionRefusedError: [Errno 111] Connection refused |
+| `tests.test_settings.test_default_currency [UTC]` | 🔁 flaky: failed, then passed on retry | 🔴 critical | AssertionError: assert 'EUR' == 'USD'      - USD   + EUR |
 | `tests.test_stats.test_mean_of_high_readings [UTC]` | ⚠️ known flaky: failed on code where it has also passed | 🔴 critical | ZeroDivisionError: division by zero |
 
 ## Flaky tests
@@ -18,16 +18,31 @@ A test is flaky when it passed and failed on identical code (same test, conftest
 
 | Severity | Test | Fail rate | Flips | Broke main | First flaky failure | Flaky code since | Last failure |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🔴 critical | `tests.test_stats.test_mean_of_high_readings [UTC]` | 75% (3/4) | 2 | 2 | `fa08883` main 2026-10-22 | `fa08883` main 2026-10-22 (oldest run in history) | `2fc446b` main 2026-10-22 |
-| 🟠 high | `tests.test_bank.test_concurrent_deposits_are_not_lost [UTC]` | 67% (2/3) | 1 | 1 | `2fc446b` main 2026-10-22 | `fa08883` main 2026-10-22 (oldest run in history) | `2fc446b` main 2026-10-22 |
-| 🟠 high | `tests.test_quotes.test_fetch_quote [PST]` | 50% (2/4) | 3 | 2 | `fa08883` main 2026-10-22 | `fa08883` main 2026-10-22 (oldest run in history) | `2fc446b` main 2026-10-22 |
-| 🟠 high | `tests.test_service.test_call_right_after_start [UTC]` | 50% (2/4) | 3 | 2 | `fa08883` main 2026-10-22 | `fa08883` main 2026-10-22 (oldest run in history) | `2fc446b` main 2026-10-22 |
-| 🟠 high | `tests.test_settings.test_default_currency` | 33% (2/6) | 3 | 2 | `937d939` main 2026-10-22 | `937d939` main 2026-10-22 (oldest run in history) | `f1831d1` main (schedule) 2026-10-22 |
-| 🟡 medium | `tests.test_settings.test_default_currency [PST]` | 33% (1/3) | 1 | 1 | `fa08883` main 2026-10-22 | `fa08883` main 2026-10-22 (oldest run in history) | `fa08883` main 2026-10-22 |
-| 🟡 medium | `tests.test_bank.test_concurrent_deposits_are_not_lost` | 20% (1/5) | 2 | 1 | `2a9f247` main 2026-10-22 | `937d939` main 2026-10-22 (oldest run in history) | `2a9f247` main 2026-10-22 |
-| 🟡 medium | `tests.test_cluster.test_map_across_nodes` | 20% (1/5) | 2 | 1 | `f1831d1` main (schedule) 2026-10-22 | `937d939` main 2026-10-22 (oldest run in history) | `f1831d1` main (schedule) 2026-10-22 |
-| 🟡 medium | `tests.test_service.test_call_right_after_start` | 20% (1/5) | 1 | 1 | `937d939` main 2026-10-22 | `937d939` main 2026-10-22 (oldest run in history) | `937d939` main 2026-10-22 |
-| 🟡 medium | `tests.test_storage.test_write_and_read_back` | 20% (1/5) | 1 | 1 | `937d939` main 2026-10-22 | `937d939` main 2026-10-22 (oldest run in history) | `937d939` main 2026-10-22 |
+| 🔴 critical | `tests.test_stats.test_mean_of_high_readings [UTC]` | 83% (252/304) | 92 | 138 | `fa08883` main 2026-10-22 | `fa08883` main 2026-10-22 (oldest run in history) | `117bb77` main (merge of #1) 2026-12-20 |
+| 🔴 critical | `tests.test_stats.test_mean_of_high_readings [PST]` | 80% (238/296) | 88 | 131 | `fa08883` main 2026-10-22 | `fa08883` main 2026-10-22 (oldest run in history) | `2f7ecd8` PR #1 2026-12-20 |
+| 🔴 critical | `tests.test_service.test_call_right_after_start [PST]` | 35% (76/220) | 106 | 56 | `2fc446b` main (schedule) 2026-10-23 | `fa08883` main 2026-10-22 (oldest run in history) | `2fc446b` main (schedule) 2026-12-19 |
+| 🔴 critical | `tests.test_quotes.test_fetch_quote [UTC]` | 33% (72/215) | 90 | 49 | `2fc446b` main (schedule) 2026-10-23 | `fa08883` main 2026-10-22 (oldest run in history) | `2f7ecd8` PR #1 2026-12-20 |
+| 🔴 critical | `tests.test_quotes.test_fetch_quote [PST]` | 31% (68/218) | 93 | 53 | `fa08883` main 2026-10-22 | `fa08883` main 2026-10-22 (oldest run in history) | `2f7ecd8` PR #1 2026-12-20 |
+| 🔴 critical | `tests.test_bank.test_concurrent_deposits_are_not_lost [UTC]` | 31% (67/215) | 84 | 50 | `2fc446b` main 2026-10-22 | `fa08883` main 2026-10-22 (oldest run in history) | `2fc446b` main (schedule) 2026-12-19 |
+| 🔴 critical | `tests.test_settings.test_default_currency [PST]` | 31% (73/237) | 145 | 72 | `fa08883` main 2026-10-22 | `fa08883` main 2026-10-22 (oldest run in history) | `2f7ecd8` PR #1 2026-12-20 |
+| 🔴 critical | `tests.test_settings.test_default_currency [UTC]` | 30% (70/235) | 140 | 69 | `2fc446b` main (schedule) 2026-10-24 | `fa08883` main 2026-10-22 (oldest run in history) | `117bb77` main (merge of #1) 2026-12-20 |
+| 🔴 critical | `tests.test_service.test_call_right_after_start [UTC]` | 28% (58/206) | 73 | 41 | `fa08883` main 2026-10-22 | `fa08883` main 2026-10-22 (oldest run in history) | `117bb77` main (merge of #1) 2026-12-20 |
+| 🔴 critical | `tests.test_bank.test_concurrent_deposits_are_not_lost [PST]` | 27% (55/203) | 67 | 38 | `2fc446b` main (schedule) 2026-10-23 | `fa08883` main 2026-10-22 (oldest run in history) | `2f7ecd8` PR #1 2026-12-20 |
+| 🔴 critical | `tests.test_events.test_replies_in_request_order [UTC]` | 21% (42/197) | 62 | 32 | `2fc446b` main (schedule) 2026-10-23 | `fa08883` main 2026-10-22 (oldest run in history) | `2fc446b` main (schedule) 2026-12-19 |
+| 🔴 critical | `tests.test_storage.test_write_and_read_back [PST]` | 18% (34/192) | 54 | 28 | `2fc446b` main (schedule) 2026-10-29 | `fa08883` main 2026-10-22 (oldest run in history) | `2fc446b` main (schedule) 2026-12-18 |
+| 🔴 critical | `tests.test_events.test_replies_in_request_order [PST]` | 17% (32/190) | 50 | 26 | `2fc446b` main (schedule) 2026-10-24 | `fa08883` main 2026-10-22 (oldest run in history) | `2fc446b` main (schedule) 2026-12-16 |
+| 🔴 critical | `tests.test_cluster.test_map_across_nodes [PST]` | 13% (23/183) | 38 | 19 | `2fc446b` main (schedule) 2026-10-25 | `fa08883` main 2026-10-22 (oldest run in history) | `2fc446b` main (schedule) 2026-12-18 |
+| 🔴 critical | `tests.test_storage.test_write_and_read_back [UTC]` | 12% (22/187) | 44 | 21 | `2fc446b` main (schedule) 2026-10-24 | `fa08883` main 2026-10-22 (oldest run in history) | `2f7ecd8` PR #1 2026-12-20 |
+| 🔴 critical | `tests.test_cluster.test_map_across_nodes [UTC]` | 10% (19/183) | 36 | 18 | `2fc446b` main (schedule) 2026-10-24 | `fa08883` main 2026-10-22 (oldest run in history) | `2fc446b` main (schedule) 2026-12-20 |
+| 🔴 critical | `tests.test_ids.test_ids_are_unique [PST]` | 4% (7/170) | 12 | 6 | `2fc446b` main (schedule) 2026-10-23 | `fa08883` main 2026-10-22 (oldest run in history) | `2fc446b` main (schedule) 2026-12-17 |
+| 🔴 critical | `tests.test_ids.test_ids_are_unique [UTC]` | 4% (7/172) | 14 | 7 | `2fc446b` main (schedule) 2026-10-23 | `fa08883` main 2026-10-22 (oldest run in history) | `2fc446b` main (schedule) 2026-12-20 |
+| 🟠 high (dormant) | `tests.test_timing.test_batch_within_latency_budget [PST]` | 8% (15/179) | 30 | 15 | `2fc446b` main (schedule) 2026-10-23 | `fa08883` main 2026-10-22 (oldest run in history) | `2fc446b` main (schedule) 2026-12-13 |
+| 🟠 high (dormant) | `tests.test_timing.test_batch_within_latency_budget [UTC]` | 7% (13/176) | 22 | 11 | `2fc446b` main (schedule) 2026-10-25 | `fa08883` main 2026-10-22 (oldest run in history) | `2fc446b` main (schedule) 2026-12-11 |
+| 🟡 medium (dormant) | `tests.test_settings.test_default_currency` | 33% (2/6) | 3 | 2 | `937d939` main 2026-10-22 | `937d939` main 2026-10-22 (oldest run in history) | `f1831d1` main (schedule) 2026-10-22 |
+| ⚪ low (dormant) | `tests.test_bank.test_concurrent_deposits_are_not_lost` | 20% (1/5) | 2 | 1 | `2a9f247` main 2026-10-22 | `937d939` main 2026-10-22 (oldest run in history) | `2a9f247` main 2026-10-22 |
+| ⚪ low (dormant) | `tests.test_cluster.test_map_across_nodes` | 20% (1/5) | 2 | 1 | `f1831d1` main (schedule) 2026-10-22 | `937d939` main 2026-10-22 (oldest run in history) | `f1831d1` main (schedule) 2026-10-22 |
+| ⚪ low (dormant) | `tests.test_service.test_call_right_after_start` | 20% (1/5) | 1 | 1 | `937d939` main 2026-10-22 | `937d939` main 2026-10-22 (oldest run in history) | `937d939` main 2026-10-22 |
+| ⚪ low (dormant) | `tests.test_storage.test_write_and_read_back` | 20% (1/5) | 1 | 1 | `937d939` main 2026-10-22 | `937d939` main 2026-10-22 (oldest run in history) | `937d939` main 2026-10-22 |
 
 ## Consistently failing tests
 
@@ -35,54 +50,75 @@ These fail on their current code and have never passed on it: likely real breaka
 
 | Test | Failing since | Failures |
 | --- | --- | --- |
+| `tests.test_reports.test_report_date_early_morning [PST]` | `fa08883` main 2026-10-22 | 328 |
 | `tests.test_stats.test_mean_of_high_readings` | `937d939` main 2026-10-22 | 8 |
-| `tests.test_reports.test_report_date_early_morning [PST]` | `fa08883` main 2026-10-22 | 4 |
-| `tests.test_stats.test_mean_of_high_readings [PST]` | `fa08883` main 2026-10-22 | 4 |
 
 ## Trends
 
 ```mermaid
 xychart-beta
-    title "First-attempt pass rate (%), last 8 runs"
-    x-axis "Run" [1, 2, 3, 4, 5, 6, 7, 8]
+    title "First-attempt pass rate (%), last 30 runs"
+    x-axis "Run" [304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333]
     y-axis "Pass rate" 0 --> 100
-    line [78.95, 89.47, 94.74, 84.21, 81.82, 90.91, 86.36, 86.36]
+    line [77.27, 95.45, 95.45, 90.91, 77.27, 81.82, 81.82, 81.82, 90.91, 77.27, 100.0, 90.91, 72.73, 86.36, 81.82, 86.36, 90.91, 95.45, 81.82, 81.82, 86.36, 95.45, 90.91, 90.91, 90.91, 90.91, 77.27, 81.82, 77.27, 86.36]
 ```
 
 ```mermaid
 xychart-beta
-    title "Flaky failures per run, last 8 runs"
-    x-axis "Run" [1, 2, 3, 4, 5, 6, 7, 8]
-    y-axis "Flaky failures" 0 --> 3
-    bar [3, 1, 0, 2, 2, 2, 1, 3]
+    title "Flaky failures per run, last 30 runs"
+    x-axis "Run" [304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333]
+    y-axis "Flaky failures" 0 --> 5
+    bar [5, 1, 0, 2, 4, 3, 4, 3, 2, 4, 0, 2, 5, 2, 4, 2, 2, 1, 3, 3, 3, 0, 2, 2, 1, 1, 5, 4, 4, 3]
 ```
 
 ```mermaid
 xychart-beta
-    title "Line coverage (%), last 8 runs"
-    x-axis "Run" [1, 2, 3, 4, 5, 6, 7, 8]
+    title "Line coverage (%), last 30 runs"
+    x-axis "Run" [304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333]
     y-axis "Coverage" 0 --> 100
-    line [84.27, 89.52, 88.71, 90.73, 88.61, 86.83, 89.32, 88.97]
+    line [87.9, 89.68, 89.68, 88.97, 88.97, 90.04, 90.75, 88.61, 88.97, 86.12, 89.68, 89.68, 88.61, 88.97, 89.68, 88.97, 90.04, 90.04, 89.32, 86.83, 89.32, 90.04, 90.04, 89.68, 89.68, 89.68, 91.1, 88.61, 89.32, 86.83]
 ```
 
 <details><summary>Run key</summary>
 
 | Run | Commit | Where | Date |
 | --- | --- | --- | --- |
-| 1 | `937d939` | main | 2026-10-22 |
-| 2 | `2a9f247` | main | 2026-10-22 |
-| 3 | `f1831d1` | main | 2026-10-22 |
-| 4 | `f1831d1` | main (schedule) | 2026-10-22 |
-| 5 | `fa08883` | main | 2026-10-22 |
-| 6 | `fa08883` | main | 2026-10-22 |
-| 7 | `2fc446b` | main | 2026-10-22 |
-| 8 | `2fc446b` | main | 2026-10-22 |
+| 304 | `2fc446b` | main (schedule) | 2026-12-17 |
+| 305 | `2fc446b` | main (schedule) | 2026-12-17 |
+| 306 | `2fc446b` | main (schedule) | 2026-12-17 |
+| 307 | `2fc446b` | main (schedule) | 2026-12-17 |
+| 308 | `2fc446b` | main (schedule) | 2026-12-17 |
+| 309 | `2fc446b` | main (schedule) | 2026-12-18 |
+| 310 | `2fc446b` | main (schedule) | 2026-12-18 |
+| 311 | `2fc446b` | main (schedule) | 2026-12-18 |
+| 312 | `2fc446b` | main (schedule) | 2026-12-18 |
+| 313 | `2fc446b` | main (schedule) | 2026-12-18 |
+| 314 | `2fc446b` | main (schedule) | 2026-12-18 |
+| 315 | `2fc446b` | main (schedule) | 2026-12-18 |
+| 316 | `2fc446b` | main (schedule) | 2026-12-18 |
+| 317 | `2fc446b` | main (schedule) | 2026-12-19 |
+| 318 | `2fc446b` | main (schedule) | 2026-12-19 |
+| 319 | `2fc446b` | main (schedule) | 2026-12-19 |
+| 320 | `2fc446b` | main (schedule) | 2026-12-19 |
+| 321 | `2fc446b` | main (schedule) | 2026-12-19 |
+| 322 | `2fc446b` | main (schedule) | 2026-12-19 |
+| 323 | `2fc446b` | main (schedule) | 2026-12-19 |
+| 324 | `2fc446b` | main (schedule) | 2026-12-19 |
+| 325 | `2fc446b` | main (schedule) | 2026-12-19 |
+| 326 | `2fc446b` | main (schedule) | 2026-12-19 |
+| 327 | `2fc446b` | main (schedule) | 2026-12-20 |
+| 328 | `2fc446b` | main (schedule) | 2026-12-20 |
+| 329 | `2fc446b` | main (schedule) | 2026-12-20 |
+| 330 | `2fc446b` | main (schedule) | 2026-12-20 |
+| 331 | `2f7ecd8` | PR #1 | 2026-12-20 |
+| 332 | `2f7ecd8` | PR #1 | 2026-12-20 |
+| 333 | `117bb77` | main (merge of #1) | 2026-12-20 |
 
 </details>
 
 ## Coverage
 
-**Total:** 88.97% of 281 statements (-0.35 vs main at `2fc446b`)
+**Total:** 86.83% of 281 statements (-4.27 vs main at `2fc446b`)
 
 ### Files no test executes
 
@@ -93,6 +129,7 @@ xychart-beta
 | File | Coverage | Missing lines |
 | --- | --- | --- |
 | `lab/node.py` | 0.0% | 3, 5-7, 9, 12-18, 21-22 |
+| `lab/service.py` | 68.57% | 35-43, 50-51 |
 
 ## Graph data
 
