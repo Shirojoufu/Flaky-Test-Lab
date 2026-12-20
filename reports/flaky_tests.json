@@ -1763,14 +1763,14 @@
   "key": "tests.test_stats.test_mean_of_high_readings [PST]",
   "status": "flaky",
   "severity": "critical",
-  "observations": 296,
-  "failures": 238,
-  "flaky_observations": 296,
-  "flaky_failures": 238,
-  "failure_rate": 0.8041,
+  "observations": 298,
+  "failures": 240,
+  "flaky_observations": 298,
+  "flaky_failures": 240,
+  "failure_rate": 0.8054,
   "flips": 88,
   "retry_flakes": 26,
-  "main_failures": 131,
+  "main_failures": 132,
   "active": true,
   "flaky_fingerprints": [
    "3d3f11962f95d0b619ef"
@@ -1939,7 +1939,8 @@
    324,
    327,
    328,
-   331
+   331,
+   333
   ],
   "first_flaky_failure": {
    "index": 4,
@@ -1972,26 +1973,26 @@
   "passes_since_fix": 0,
   "passes_needed": 0,
   "last_failure": {
-   "index": 331,
-   "sha": "2f7ecd8284e76d7f842fb38fcf7d7af7e5e61fdb",
-   "timestamp": "2026-12-20T12:32:58Z",
-   "event": "pull_request",
-   "ref": "refs/pull/1/merge",
-   "pr_number": 1,
-   "merged_pr": null,
-   "run_id": "50625605863",
+   "index": 333,
+   "sha": "117bb77d6e9d003a9a597691e56cc76b91a10ae8",
+   "timestamp": "2026-12-20T12:37:34Z",
+   "event": "push",
+   "ref": "refs/heads/main",
+   "pr_number": null,
+   "merged_pr": 1,
+   "run_id": "50626071030",
    "run_attempt": 1,
    "environment": "PST"
   },
   "last_seen": {
-   "index": 331,
-   "sha": "2f7ecd8284e76d7f842fb38fcf7d7af7e5e61fdb",
-   "timestamp": "2026-12-20T12:32:58Z",
-   "event": "pull_request",
-   "ref": "refs/pull/1/merge",
-   "pr_number": 1,
-   "merged_pr": null,
-   "run_id": "50625605863",
+   "index": 333,
+   "sha": "117bb77d6e9d003a9a597691e56cc76b91a10ae8",
+   "timestamp": "2026-12-20T12:37:34Z",
+   "event": "push",
+   "ref": "refs/heads/main",
+   "pr_number": null,
+   "merged_pr": 1,
+   "run_id": "50626071030",
    "run_attempt": 1,
    "environment": "PST"
   },
@@ -3475,6 +3476,16 @@
     331,
     1,
     "failed"
+   ],
+   [
+    333,
+    0,
+    "failed"
+   ],
+   [
+    333,
+    1,
+    "failed"
    ]
   ]
  },
@@ -3482,11 +3493,11 @@
   "key": "tests.test_service.test_call_right_after_start [PST]",
   "status": "flaky",
   "severity": "critical",
-  "observations": 220,
+  "observations": 221,
   "failures": 76,
-  "flaky_observations": 220,
+  "flaky_observations": 221,
   "flaky_failures": 76,
-  "failure_rate": 0.3455,
+  "failure_rate": 0.3439,
   "flips": 106,
   "retry_flakes": 36,
   "main_failures": 56,
@@ -3658,7 +3669,8 @@
    324,
    327,
    328,
-   331
+   331,
+   333
   ],
   "first_flaky_failure": {
    "index": 8,
@@ -3703,14 +3715,14 @@
    "environment": "PST"
   },
   "last_seen": {
-   "index": 331,
-   "sha": "2f7ecd8284e76d7f842fb38fcf7d7af7e5e61fdb",
-   "timestamp": "2026-12-20T12:32:58Z",
-   "event": "pull_request",
-   "ref": "refs/pull/1/merge",
-   "pr_number": 1,
-   "merged_pr": null,
-   "run_id": "50625605863",
+   "index": 333,
+   "sha": "117bb77d6e9d003a9a597691e56cc76b91a10ae8",
+   "timestamp": "2026-12-20T12:37:34Z",
+   "event": "push",
+   "ref": "refs/heads/main",
+   "pr_number": null,
+   "merged_pr": 1,
+   "run_id": "50626071030",
    "run_attempt": 1,
    "environment": "PST"
   },
@@ -4812,6 +4824,11 @@
    ],
    [
     331,
+    0,
+    "passed"
+   ],
+   [
+    333,
     0,
     "passed"
    ]
@@ -6133,1335 +6150,6 @@
   ]
  },
  {
-  "key": "tests.test_quotes.test_fetch_quote [PST]",
-  "status": "flaky",
-  "severity": "critical",
-  "observations": 218,
-  "failures": 68,
-  "flaky_observations": 218,
-  "flaky_failures": 68,
-  "failure_rate": 0.3119,
-  "flips": 93,
-  "retry_flakes": 40,
-  "main_failures": 53,
-  "active": true,
-  "flaky_fingerprints": [
-   "de9731889ae8db63858f"
-  ],
-  "flaky_runs": [
-   4,
-   6,
-   8,
-   10,
-   12,
-   14,
-   16,
-   18,
-   21,
-   22,
-   25,
-   26,
-   28,
-   31,
-   32,
-   34,
-   36,
-   38,
-   41,
-   42,
-   44,
-   46,
-   48,
-   50,
-   52,
-   55,
-   56,
-   58,
-   61,
-   62,
-   65,
-   67,
-   68,
-   71,
-   73,
-   75,
-   77,
-   78,
-   80,
-   83,
-   85,
-   87,
-   89,
-   91,
-   93,
-   94,
-   96,
-   99,
-   100,
-   103,
-   105,
-   107,
-   108,
-   110,
-   112,
-   115,
-   116,
-   119,
-   120,
-   122,
-   125,
-   126,
-   128,
-   130,
-   133,
-   134,
-   137,
-   138,
-   140,
-   142,
-   145,
-   147,
-   149,
-   150,
-   153,
-   155,
-   156,
-   158,
-   160,
-   162,
-   165,
-   166,
-   168,
-   170,
-   173,
-   174,
-   177,
-   178,
-   181,
-   183,
-   184,
-   186,
-   188,
-   190,
-   193,
-   195,
-   197,
-   199,
-   200,
-   202,
-   204,
-   207,
-   209,
-   211,
-   212,
-   214,
-   216,
-   219,
-   221,
-   222,
-   224,
-   226,
-   229,
-   231,
-   233,
-   234,
-   236,
-   239,
-   241,
-   243,
-   244,
-   247,
-   249,
-   251,
-   252,
-   255,
-   256,
-   259,
-   261,
-   262,
-   264,
-   266,
-   269,
-   271,
-   273,
-   275,
-   276,
-   279,
-   281,
-   282,
-   284,
-   286,
-   289,
-   291,
-   292,
-   294,
-   297,
-   298,
-   300,
-   302,
-   305,
-   307,
-   308,
-   310,
-   312,
-   315,
-   316,
-   318,
-   321,
-   322,
-   324,
-   327,
-   328,
-   331
-  ],
-  "first_flaky_failure": {
-   "index": 4,
-   "sha": "fa0888360b10432bae0bbb86ebccdd5d3bd52f07",
-   "timestamp": "2026-10-22T21:41:15Z",
-   "event": "push",
-   "ref": "refs/heads/main",
-   "pr_number": null,
-   "merged_pr": null,
-   "run_id": "39859211928",
-   "run_attempt": 1,
-   "environment": "PST"
-  },
-  "introduced_in": {
-   "index": 4,
-   "sha": "fa0888360b10432bae0bbb86ebccdd5d3bd52f07",
-   "timestamp": "2026-10-22T21:41:15Z",
-   "event": "push",
-   "ref": "refs/heads/main",
-   "pr_number": null,
-   "merged_pr": null,
-   "run_id": "39859211928",
-   "run_attempt": 1,
-   "environment": "PST"
-  },
-  "previous_code_seen_in": null,
-  "failing_since": null,
-  "fixed_in": null,
-  "possibly_fixed_in": null,
-  "passes_since_fix": 0,
-  "passes_needed": 0,
-  "last_failure": {
-   "index": 331,
-   "sha": "2f7ecd8284e76d7f842fb38fcf7d7af7e5e61fdb",
-   "timestamp": "2026-12-20T12:32:58Z",
-   "event": "pull_request",
-   "ref": "refs/pull/1/merge",
-   "pr_number": 1,
-   "merged_pr": null,
-   "run_id": "50625605863",
-   "run_attempt": 1,
-   "environment": "PST"
-  },
-  "last_seen": {
-   "index": 331,
-   "sha": "2f7ecd8284e76d7f842fb38fcf7d7af7e5e61fdb",
-   "timestamp": "2026-12-20T12:32:58Z",
-   "event": "pull_request",
-   "ref": "refs/pull/1/merge",
-   "pr_number": 1,
-   "merged_pr": null,
-   "run_id": "50625605863",
-   "run_attempt": 1,
-   "environment": "PST"
-  },
-  "timeline": [
-   [
-    4,
-    0,
-    "failed"
-   ],
-   [
-    4,
-    1,
-    "passed"
-   ],
-   [
-    6,
-    0,
-    "failed"
-   ],
-   [
-    6,
-    1,
-    "passed"
-   ],
-   [
-    8,
-    0,
-    "passed"
-   ],
-   [
-    10,
-    0,
-    "passed"
-   ],
-   [
-    12,
-    0,
-    "passed"
-   ],
-   [
-    14,
-    0,
-    "passed"
-   ],
-   [
-    16,
-    0,
-    "failed"
-   ],
-   [
-    16,
-    1,
-    "passed"
-   ],
-   [
-    18,
-    0,
-    "failed"
-   ],
-   [
-    18,
-    1,
-    "passed"
-   ],
-   [
-    21,
-    0,
-    "passed"
-   ],
-   [
-    22,
-    0,
-    "passed"
-   ],
-   [
-    25,
-    0,
-    "passed"
-   ],
-   [
-    26,
-    0,
-    "passed"
-   ],
-   [
-    28,
-    0,
-    "passed"
-   ],
-   [
-    31,
-    0,
-    "failed"
-   ],
-   [
-    31,
-    1,
-    "passed"
-   ],
-   [
-    32,
-    0,
-    "passed"
-   ],
-   [
-    34,
-    0,
-    "failed"
-   ],
-   [
-    34,
-    1,
-    "passed"
-   ],
-   [
-    36,
-    0,
-    "passed"
-   ],
-   [
-    38,
-    0,
-    "passed"
-   ],
-   [
-    41,
-    0,
-    "passed"
-   ],
-   [
-    42,
-    0,
-    "passed"
-   ],
-   [
-    44,
-    0,
-    "passed"
-   ],
-   [
-    46,
-    0,
-    "passed"
-   ],
-   [
-    48,
-    0,
-    "passed"
-   ],
-   [
-    50,
-    0,
-    "passed"
-   ],
-   [
-    52,
-    0,
-    "failed"
-   ],
-   [
-    52,
-    1,
-    "passed"
-   ],
-   [
-    55,
-    0,
-    "failed"
-   ],
-   [
-    55,
-    1,
-    "passed"
-   ],
-   [
-    56,
-    0,
-    "passed"
-   ],
-   [
-    58,
-    0,
-    "passed"
-   ],
-   [
-    61,
-    0,
-    "failed"
-   ],
-   [
-    61,
-    1,
-    "passed"
-   ],
-   [
-    62,
-    0,
-    "passed"
-   ],
-   [
-    65,
-    0,
-    "failed"
-   ],
-   [
-    65,
-    1,
-    "passed"
-   ],
-   [
-    67,
-    0,
-    "passed"
-   ],
-   [
-    68,
-    0,
-    "passed"
-   ],
-   [
-    71,
-    0,
-    "passed"
-   ],
-   [
-    73,
-    0,
-    "passed"
-   ],
-   [
-    75,
-    0,
-    "failed"
-   ],
-   [
-    75,
-    1,
-    "passed"
-   ],
-   [
-    77,
-    0,
-    "passed"
-   ],
-   [
-    78,
-    0,
-    "failed"
-   ],
-   [
-    78,
-    1,
-    "failed"
-   ],
-   [
-    80,
-    0,
-    "failed"
-   ],
-   [
-    80,
-    1,
-    "passed"
-   ],
-   [
-    83,
-    0,
-    "passed"
-   ],
-   [
-    85,
-    0,
-    "failed"
-   ],
-   [
-    85,
-    1,
-    "passed"
-   ],
-   [
-    87,
-    0,
-    "passed"
-   ],
-   [
-    89,
-    0,
-    "passed"
-   ],
-   [
-    91,
-    0,
-    "failed"
-   ],
-   [
-    91,
-    1,
-    "failed"
-   ],
-   [
-    93,
-    0,
-    "passed"
-   ],
-   [
-    94,
-    0,
-    "failed"
-   ],
-   [
-    94,
-    1,
-    "failed"
-   ],
-   [
-    96,
-    0,
-    "failed"
-   ],
-   [
-    96,
-    1,
-    "passed"
-   ],
-   [
-    99,
-    0,
-    "passed"
-   ],
-   [
-    100,
-    0,
-    "passed"
-   ],
-   [
-    103,
-    0,
-    "failed"
-   ],
-   [
-    103,
-    1,
-    "passed"
-   ],
-   [
-    105,
-    0,
-    "passed"
-   ],
-   [
-    107,
-    0,
-    "passed"
-   ],
-   [
-    108,
-    0,
-    "failed"
-   ],
-   [
-    108,
-    1,
-    "failed"
-   ],
-   [
-    110,
-    0,
-    "passed"
-   ],
-   [
-    112,
-    0,
-    "failed"
-   ],
-   [
-    112,
-    1,
-    "passed"
-   ],
-   [
-    115,
-    0,
-    "passed"
-   ],
-   [
-    116,
-    0,
-    "failed"
-   ],
-   [
-    116,
-    1,
-    "passed"
-   ],
-   [
-    119,
-    0,
-    "passed"
-   ],
-   [
-    120,
-    0,
-    "passed"
-   ],
-   [
-    122,
-    0,
-    "passed"
-   ],
-   [
-    125,
-    0,
-    "passed"
-   ],
-   [
-    126,
-    0,
-    "passed"
-   ],
-   [
-    128,
-    0,
-    "failed"
-   ],
-   [
-    128,
-    1,
-    "passed"
-   ],
-   [
-    130,
-    0,
-    "failed"
-   ],
-   [
-    130,
-    1,
-    "passed"
-   ],
-   [
-    133,
-    0,
-    "passed"
-   ],
-   [
-    134,
-    0,
-    "failed"
-   ],
-   [
-    134,
-    1,
-    "passed"
-   ],
-   [
-    137,
-    0,
-    "passed"
-   ],
-   [
-    138,
-    0,
-    "passed"
-   ],
-   [
-    140,
-    0,
-    "failed"
-   ],
-   [
-    140,
-    1,
-    "failed"
-   ],
-   [
-    142,
-    0,
-    "passed"
-   ],
-   [
-    145,
-    0,
-    "passed"
-   ],
-   [
-    147,
-    0,
-    "passed"
-   ],
-   [
-    149,
-    0,
-    "passed"
-   ],
-   [
-    150,
-    0,
-    "passed"
-   ],
-   [
-    153,
-    0,
-    "failed"
-   ],
-   [
-    153,
-    1,
-    "passed"
-   ],
-   [
-    155,
-    0,
-    "passed"
-   ],
-   [
-    156,
-    0,
-    "failed"
-   ],
-   [
-    156,
-    1,
-    "passed"
-   ],
-   [
-    158,
-    0,
-    "passed"
-   ],
-   [
-    160,
-    0,
-    "passed"
-   ],
-   [
-    162,
-    0,
-    "failed"
-   ],
-   [
-    162,
-    1,
-    "passed"
-   ],
-   [
-    165,
-    0,
-    "passed"
-   ],
-   [
-    166,
-    0,
-    "passed"
-   ],
-   [
-    168,
-    0,
-    "failed"
-   ],
-   [
-    168,
-    1,
-    "passed"
-   ],
-   [
-    170,
-    0,
-    "passed"
-   ],
-   [
-    173,
-    0,
-    "failed"
-   ],
-   [
-    173,
-    1,
-    "failed"
-   ],
-   [
-    174,
-    0,
-    "failed"
-   ],
-   [
-    174,
-    1,
-    "passed"
-   ],
-   [
-    177,
-    0,
-    "failed"
-   ],
-   [
-    177,
-    1,
-    "failed"
-   ],
-   [
-    178,
-    0,
-    "passed"
-   ],
-   [
-    181,
-    0,
-    "passed"
-   ],
-   [
-    183,
-    0,
-    "passed"
-   ],
-   [
-    184,
-    0,
-    "passed"
-   ],
-   [
-    186,
-    0,
-    "passed"
-   ],
-   [
-    188,
-    0,
-    "passed"
-   ],
-   [
-    190,
-    0,
-    "passed"
-   ],
-   [
-    193,
-    0,
-    "failed"
-   ],
-   [
-    193,
-    1,
-    "passed"
-   ],
-   [
-    195,
-    0,
-    "passed"
-   ],
-   [
-    197,
-    0,
-    "failed"
-   ],
-   [
-    197,
-    1,
-    "passed"
-   ],
-   [
-    199,
-    0,
-    "passed"
-   ],
-   [
-    200,
-    0,
-    "passed"
-   ],
-   [
-    202,
-    0,
-    "passed"
-   ],
-   [
-    204,
-    0,
-    "passed"
-   ],
-   [
-    207,
-    0,
-    "passed"
-   ],
-   [
-    209,
-    0,
-    "passed"
-   ],
-   [
-    211,
-    0,
-    "passed"
-   ],
-   [
-    212,
-    0,
-    "passed"
-   ],
-   [
-    214,
-    0,
-    "passed"
-   ],
-   [
-    216,
-    0,
-    "passed"
-   ],
-   [
-    219,
-    0,
-    "passed"
-   ],
-   [
-    221,
-    0,
-    "passed"
-   ],
-   [
-    222,
-    0,
-    "failed"
-   ],
-   [
-    222,
-    1,
-    "failed"
-   ],
-   [
-    224,
-    0,
-    "passed"
-   ],
-   [
-    226,
-    0,
-    "failed"
-   ],
-   [
-    226,
-    1,
-    "passed"
-   ],
-   [
-    229,
-    0,
-    "passed"
-   ],
-   [
-    231,
-    0,
-    "passed"
-   ],
-   [
-    233,
-    0,
-    "passed"
-   ],
-   [
-    234,
-    0,
-    "passed"
-   ],
-   [
-    236,
-    0,
-    "failed"
-   ],
-   [
-    236,
-    1,
-    "passed"
-   ],
-   [
-    239,
-    0,
-    "passed"
-   ],
-   [
-    241,
-    0,
-    "passed"
-   ],
-   [
-    243,
-    0,
-    "passed"
-   ],
-   [
-    244,
-    0,
-    "passed"
-   ],
-   [
-    247,
-    0,
-    "passed"
-   ],
-   [
-    249,
-    0,
-    "failed"
-   ],
-   [
-    249,
-    1,
-    "failed"
-   ],
-   [
-    251,
-    0,
-    "failed"
-   ],
-   [
-    251,
-    1,
-    "passed"
-   ],
-   [
-    252,
-    0,
-    "passed"
-   ],
-   [
-    255,
-    0,
-    "failed"
-   ],
-   [
-    255,
-    1,
-    "passed"
-   ],
-   [
-    256,
-    0,
-    "failed"
-   ],
-   [
-    256,
-    1,
-    "passed"
-   ],
-   [
-    259,
-    0,
-    "passed"
-   ],
-   [
-    261,
-    0,
-    "passed"
-   ],
-   [
-    262,
-    0,
-    "passed"
-   ],
-   [
-    264,
-    0,
-    "passed"
-   ],
-   [
-    266,
-    0,
-    "failed"
-   ],
-   [
-    266,
-    1,
-    "failed"
-   ],
-   [
-    269,
-    0,
-    "passed"
-   ],
-   [
-    271,
-    0,
-    "failed"
-   ],
-   [
-    271,
-    1,
-    "failed"
-   ],
-   [
-    273,
-    0,
-    "passed"
-   ],
-   [
-    275,
-    0,
-    "passed"
-   ],
-   [
-    276,
-    0,
-    "passed"
-   ],
-   [
-    279,
-    0,
-    "failed"
-   ],
-   [
-    279,
-    1,
-    "passed"
-   ],
-   [
-    281,
-    0,
-    "passed"
-   ],
-   [
-    282,
-    0,
-    "passed"
-   ],
-   [
-    284,
-    0,
-    "failed"
-   ],
-   [
-    284,
-    1,
-    "passed"
-   ],
-   [
-    286,
-    0,
-    "passed"
-   ],
-   [
-    289,
-    0,
-    "passed"
-   ],
-   [
-    291,
-    0,
-    "passed"
-   ],
-   [
-    292,
-    0,
-    "passed"
-   ],
-   [
-    294,
-    0,
-    "passed"
-   ],
-   [
-    297,
-    0,
-    "failed"
-   ],
-   [
-    297,
-    1,
-    "passed"
-   ],
-   [
-    298,
-    0,
-    "passed"
-   ],
-   [
-    300,
-    0,
-    "passed"
-   ],
-   [
-    302,
-    0,
-    "failed"
-   ],
-   [
-    302,
-    1,
-    "passed"
-   ],
-   [
-    305,
-    0,
-    "passed"
-   ],
-   [
-    307,
-    0,
-    "failed"
-   ],
-   [
-    307,
-    1,
-    "failed"
-   ],
-   [
-    308,
-    0,
-    "failed"
-   ],
-   [
-    308,
-    1,
-    "passed"
-   ],
-   [
-    310,
-    0,
-    "passed"
-   ],
-   [
-    312,
-    0,
-    "passed"
-   ],
-   [
-    315,
-    0,
-    "failed"
-   ],
-   [
-    315,
-    1,
-    "failed"
-   ],
-   [
-    316,
-    0,
-    "failed"
-   ],
-   [
-    316,
-    1,
-    "failed"
-   ],
-   [
-    318,
-    0,
-    "failed"
-   ],
-   [
-    318,
-    1,
-    "passed"
-   ],
-   [
-    321,
-    0,
-    "failed"
-   ],
-   [
-    321,
-    1,
-    "passed"
-   ],
-   [
-    322,
-    0,
-    "passed"
-   ],
-   [
-    324,
-    0,
-    "passed"
-   ],
-   [
-    327,
-    0,
-    "passed"
-   ],
-   [
-    328,
-    0,
-    "passed"
-   ],
-   [
-    331,
-    0,
-    "failed"
-   ],
-   [
-    331,
-    1,
-    "passed"
-   ]
-  ]
- },
- {
   "key": "tests.test_bank.test_concurrent_deposits_are_not_lost [UTC]",
   "status": "flaky",
   "severity": "critical",
@@ -8777,17 +7465,1352 @@
   ]
  },
  {
+  "key": "tests.test_quotes.test_fetch_quote [PST]",
+  "status": "flaky",
+  "severity": "critical",
+  "observations": 219,
+  "failures": 68,
+  "flaky_observations": 219,
+  "flaky_failures": 68,
+  "failure_rate": 0.3105,
+  "flips": 93,
+  "retry_flakes": 40,
+  "main_failures": 53,
+  "active": true,
+  "flaky_fingerprints": [
+   "de9731889ae8db63858f"
+  ],
+  "flaky_runs": [
+   4,
+   6,
+   8,
+   10,
+   12,
+   14,
+   16,
+   18,
+   21,
+   22,
+   25,
+   26,
+   28,
+   31,
+   32,
+   34,
+   36,
+   38,
+   41,
+   42,
+   44,
+   46,
+   48,
+   50,
+   52,
+   55,
+   56,
+   58,
+   61,
+   62,
+   65,
+   67,
+   68,
+   71,
+   73,
+   75,
+   77,
+   78,
+   80,
+   83,
+   85,
+   87,
+   89,
+   91,
+   93,
+   94,
+   96,
+   99,
+   100,
+   103,
+   105,
+   107,
+   108,
+   110,
+   112,
+   115,
+   116,
+   119,
+   120,
+   122,
+   125,
+   126,
+   128,
+   130,
+   133,
+   134,
+   137,
+   138,
+   140,
+   142,
+   145,
+   147,
+   149,
+   150,
+   153,
+   155,
+   156,
+   158,
+   160,
+   162,
+   165,
+   166,
+   168,
+   170,
+   173,
+   174,
+   177,
+   178,
+   181,
+   183,
+   184,
+   186,
+   188,
+   190,
+   193,
+   195,
+   197,
+   199,
+   200,
+   202,
+   204,
+   207,
+   209,
+   211,
+   212,
+   214,
+   216,
+   219,
+   221,
+   222,
+   224,
+   226,
+   229,
+   231,
+   233,
+   234,
+   236,
+   239,
+   241,
+   243,
+   244,
+   247,
+   249,
+   251,
+   252,
+   255,
+   256,
+   259,
+   261,
+   262,
+   264,
+   266,
+   269,
+   271,
+   273,
+   275,
+   276,
+   279,
+   281,
+   282,
+   284,
+   286,
+   289,
+   291,
+   292,
+   294,
+   297,
+   298,
+   300,
+   302,
+   305,
+   307,
+   308,
+   310,
+   312,
+   315,
+   316,
+   318,
+   321,
+   322,
+   324,
+   327,
+   328,
+   331,
+   333
+  ],
+  "first_flaky_failure": {
+   "index": 4,
+   "sha": "fa0888360b10432bae0bbb86ebccdd5d3bd52f07",
+   "timestamp": "2026-10-22T21:41:15Z",
+   "event": "push",
+   "ref": "refs/heads/main",
+   "pr_number": null,
+   "merged_pr": null,
+   "run_id": "39859211928",
+   "run_attempt": 1,
+   "environment": "PST"
+  },
+  "introduced_in": {
+   "index": 4,
+   "sha": "fa0888360b10432bae0bbb86ebccdd5d3bd52f07",
+   "timestamp": "2026-10-22T21:41:15Z",
+   "event": "push",
+   "ref": "refs/heads/main",
+   "pr_number": null,
+   "merged_pr": null,
+   "run_id": "39859211928",
+   "run_attempt": 1,
+   "environment": "PST"
+  },
+  "previous_code_seen_in": null,
+  "failing_since": null,
+  "fixed_in": null,
+  "possibly_fixed_in": null,
+  "passes_since_fix": 0,
+  "passes_needed": 0,
+  "last_failure": {
+   "index": 331,
+   "sha": "2f7ecd8284e76d7f842fb38fcf7d7af7e5e61fdb",
+   "timestamp": "2026-12-20T12:32:58Z",
+   "event": "pull_request",
+   "ref": "refs/pull/1/merge",
+   "pr_number": 1,
+   "merged_pr": null,
+   "run_id": "50625605863",
+   "run_attempt": 1,
+   "environment": "PST"
+  },
+  "last_seen": {
+   "index": 333,
+   "sha": "117bb77d6e9d003a9a597691e56cc76b91a10ae8",
+   "timestamp": "2026-12-20T12:37:34Z",
+   "event": "push",
+   "ref": "refs/heads/main",
+   "pr_number": null,
+   "merged_pr": 1,
+   "run_id": "50626071030",
+   "run_attempt": 1,
+   "environment": "PST"
+  },
+  "timeline": [
+   [
+    4,
+    0,
+    "failed"
+   ],
+   [
+    4,
+    1,
+    "passed"
+   ],
+   [
+    6,
+    0,
+    "failed"
+   ],
+   [
+    6,
+    1,
+    "passed"
+   ],
+   [
+    8,
+    0,
+    "passed"
+   ],
+   [
+    10,
+    0,
+    "passed"
+   ],
+   [
+    12,
+    0,
+    "passed"
+   ],
+   [
+    14,
+    0,
+    "passed"
+   ],
+   [
+    16,
+    0,
+    "failed"
+   ],
+   [
+    16,
+    1,
+    "passed"
+   ],
+   [
+    18,
+    0,
+    "failed"
+   ],
+   [
+    18,
+    1,
+    "passed"
+   ],
+   [
+    21,
+    0,
+    "passed"
+   ],
+   [
+    22,
+    0,
+    "passed"
+   ],
+   [
+    25,
+    0,
+    "passed"
+   ],
+   [
+    26,
+    0,
+    "passed"
+   ],
+   [
+    28,
+    0,
+    "passed"
+   ],
+   [
+    31,
+    0,
+    "failed"
+   ],
+   [
+    31,
+    1,
+    "passed"
+   ],
+   [
+    32,
+    0,
+    "passed"
+   ],
+   [
+    34,
+    0,
+    "failed"
+   ],
+   [
+    34,
+    1,
+    "passed"
+   ],
+   [
+    36,
+    0,
+    "passed"
+   ],
+   [
+    38,
+    0,
+    "passed"
+   ],
+   [
+    41,
+    0,
+    "passed"
+   ],
+   [
+    42,
+    0,
+    "passed"
+   ],
+   [
+    44,
+    0,
+    "passed"
+   ],
+   [
+    46,
+    0,
+    "passed"
+   ],
+   [
+    48,
+    0,
+    "passed"
+   ],
+   [
+    50,
+    0,
+    "passed"
+   ],
+   [
+    52,
+    0,
+    "failed"
+   ],
+   [
+    52,
+    1,
+    "passed"
+   ],
+   [
+    55,
+    0,
+    "failed"
+   ],
+   [
+    55,
+    1,
+    "passed"
+   ],
+   [
+    56,
+    0,
+    "passed"
+   ],
+   [
+    58,
+    0,
+    "passed"
+   ],
+   [
+    61,
+    0,
+    "failed"
+   ],
+   [
+    61,
+    1,
+    "passed"
+   ],
+   [
+    62,
+    0,
+    "passed"
+   ],
+   [
+    65,
+    0,
+    "failed"
+   ],
+   [
+    65,
+    1,
+    "passed"
+   ],
+   [
+    67,
+    0,
+    "passed"
+   ],
+   [
+    68,
+    0,
+    "passed"
+   ],
+   [
+    71,
+    0,
+    "passed"
+   ],
+   [
+    73,
+    0,
+    "passed"
+   ],
+   [
+    75,
+    0,
+    "failed"
+   ],
+   [
+    75,
+    1,
+    "passed"
+   ],
+   [
+    77,
+    0,
+    "passed"
+   ],
+   [
+    78,
+    0,
+    "failed"
+   ],
+   [
+    78,
+    1,
+    "failed"
+   ],
+   [
+    80,
+    0,
+    "failed"
+   ],
+   [
+    80,
+    1,
+    "passed"
+   ],
+   [
+    83,
+    0,
+    "passed"
+   ],
+   [
+    85,
+    0,
+    "failed"
+   ],
+   [
+    85,
+    1,
+    "passed"
+   ],
+   [
+    87,
+    0,
+    "passed"
+   ],
+   [
+    89,
+    0,
+    "passed"
+   ],
+   [
+    91,
+    0,
+    "failed"
+   ],
+   [
+    91,
+    1,
+    "failed"
+   ],
+   [
+    93,
+    0,
+    "passed"
+   ],
+   [
+    94,
+    0,
+    "failed"
+   ],
+   [
+    94,
+    1,
+    "failed"
+   ],
+   [
+    96,
+    0,
+    "failed"
+   ],
+   [
+    96,
+    1,
+    "passed"
+   ],
+   [
+    99,
+    0,
+    "passed"
+   ],
+   [
+    100,
+    0,
+    "passed"
+   ],
+   [
+    103,
+    0,
+    "failed"
+   ],
+   [
+    103,
+    1,
+    "passed"
+   ],
+   [
+    105,
+    0,
+    "passed"
+   ],
+   [
+    107,
+    0,
+    "passed"
+   ],
+   [
+    108,
+    0,
+    "failed"
+   ],
+   [
+    108,
+    1,
+    "failed"
+   ],
+   [
+    110,
+    0,
+    "passed"
+   ],
+   [
+    112,
+    0,
+    "failed"
+   ],
+   [
+    112,
+    1,
+    "passed"
+   ],
+   [
+    115,
+    0,
+    "passed"
+   ],
+   [
+    116,
+    0,
+    "failed"
+   ],
+   [
+    116,
+    1,
+    "passed"
+   ],
+   [
+    119,
+    0,
+    "passed"
+   ],
+   [
+    120,
+    0,
+    "passed"
+   ],
+   [
+    122,
+    0,
+    "passed"
+   ],
+   [
+    125,
+    0,
+    "passed"
+   ],
+   [
+    126,
+    0,
+    "passed"
+   ],
+   [
+    128,
+    0,
+    "failed"
+   ],
+   [
+    128,
+    1,
+    "passed"
+   ],
+   [
+    130,
+    0,
+    "failed"
+   ],
+   [
+    130,
+    1,
+    "passed"
+   ],
+   [
+    133,
+    0,
+    "passed"
+   ],
+   [
+    134,
+    0,
+    "failed"
+   ],
+   [
+    134,
+    1,
+    "passed"
+   ],
+   [
+    137,
+    0,
+    "passed"
+   ],
+   [
+    138,
+    0,
+    "passed"
+   ],
+   [
+    140,
+    0,
+    "failed"
+   ],
+   [
+    140,
+    1,
+    "failed"
+   ],
+   [
+    142,
+    0,
+    "passed"
+   ],
+   [
+    145,
+    0,
+    "passed"
+   ],
+   [
+    147,
+    0,
+    "passed"
+   ],
+   [
+    149,
+    0,
+    "passed"
+   ],
+   [
+    150,
+    0,
+    "passed"
+   ],
+   [
+    153,
+    0,
+    "failed"
+   ],
+   [
+    153,
+    1,
+    "passed"
+   ],
+   [
+    155,
+    0,
+    "passed"
+   ],
+   [
+    156,
+    0,
+    "failed"
+   ],
+   [
+    156,
+    1,
+    "passed"
+   ],
+   [
+    158,
+    0,
+    "passed"
+   ],
+   [
+    160,
+    0,
+    "passed"
+   ],
+   [
+    162,
+    0,
+    "failed"
+   ],
+   [
+    162,
+    1,
+    "passed"
+   ],
+   [
+    165,
+    0,
+    "passed"
+   ],
+   [
+    166,
+    0,
+    "passed"
+   ],
+   [
+    168,
+    0,
+    "failed"
+   ],
+   [
+    168,
+    1,
+    "passed"
+   ],
+   [
+    170,
+    0,
+    "passed"
+   ],
+   [
+    173,
+    0,
+    "failed"
+   ],
+   [
+    173,
+    1,
+    "failed"
+   ],
+   [
+    174,
+    0,
+    "failed"
+   ],
+   [
+    174,
+    1,
+    "passed"
+   ],
+   [
+    177,
+    0,
+    "failed"
+   ],
+   [
+    177,
+    1,
+    "failed"
+   ],
+   [
+    178,
+    0,
+    "passed"
+   ],
+   [
+    181,
+    0,
+    "passed"
+   ],
+   [
+    183,
+    0,
+    "passed"
+   ],
+   [
+    184,
+    0,
+    "passed"
+   ],
+   [
+    186,
+    0,
+    "passed"
+   ],
+   [
+    188,
+    0,
+    "passed"
+   ],
+   [
+    190,
+    0,
+    "passed"
+   ],
+   [
+    193,
+    0,
+    "failed"
+   ],
+   [
+    193,
+    1,
+    "passed"
+   ],
+   [
+    195,
+    0,
+    "passed"
+   ],
+   [
+    197,
+    0,
+    "failed"
+   ],
+   [
+    197,
+    1,
+    "passed"
+   ],
+   [
+    199,
+    0,
+    "passed"
+   ],
+   [
+    200,
+    0,
+    "passed"
+   ],
+   [
+    202,
+    0,
+    "passed"
+   ],
+   [
+    204,
+    0,
+    "passed"
+   ],
+   [
+    207,
+    0,
+    "passed"
+   ],
+   [
+    209,
+    0,
+    "passed"
+   ],
+   [
+    211,
+    0,
+    "passed"
+   ],
+   [
+    212,
+    0,
+    "passed"
+   ],
+   [
+    214,
+    0,
+    "passed"
+   ],
+   [
+    216,
+    0,
+    "passed"
+   ],
+   [
+    219,
+    0,
+    "passed"
+   ],
+   [
+    221,
+    0,
+    "passed"
+   ],
+   [
+    222,
+    0,
+    "failed"
+   ],
+   [
+    222,
+    1,
+    "failed"
+   ],
+   [
+    224,
+    0,
+    "passed"
+   ],
+   [
+    226,
+    0,
+    "failed"
+   ],
+   [
+    226,
+    1,
+    "passed"
+   ],
+   [
+    229,
+    0,
+    "passed"
+   ],
+   [
+    231,
+    0,
+    "passed"
+   ],
+   [
+    233,
+    0,
+    "passed"
+   ],
+   [
+    234,
+    0,
+    "passed"
+   ],
+   [
+    236,
+    0,
+    "failed"
+   ],
+   [
+    236,
+    1,
+    "passed"
+   ],
+   [
+    239,
+    0,
+    "passed"
+   ],
+   [
+    241,
+    0,
+    "passed"
+   ],
+   [
+    243,
+    0,
+    "passed"
+   ],
+   [
+    244,
+    0,
+    "passed"
+   ],
+   [
+    247,
+    0,
+    "passed"
+   ],
+   [
+    249,
+    0,
+    "failed"
+   ],
+   [
+    249,
+    1,
+    "failed"
+   ],
+   [
+    251,
+    0,
+    "failed"
+   ],
+   [
+    251,
+    1,
+    "passed"
+   ],
+   [
+    252,
+    0,
+    "passed"
+   ],
+   [
+    255,
+    0,
+    "failed"
+   ],
+   [
+    255,
+    1,
+    "passed"
+   ],
+   [
+    256,
+    0,
+    "failed"
+   ],
+   [
+    256,
+    1,
+    "passed"
+   ],
+   [
+    259,
+    0,
+    "passed"
+   ],
+   [
+    261,
+    0,
+    "passed"
+   ],
+   [
+    262,
+    0,
+    "passed"
+   ],
+   [
+    264,
+    0,
+    "passed"
+   ],
+   [
+    266,
+    0,
+    "failed"
+   ],
+   [
+    266,
+    1,
+    "failed"
+   ],
+   [
+    269,
+    0,
+    "passed"
+   ],
+   [
+    271,
+    0,
+    "failed"
+   ],
+   [
+    271,
+    1,
+    "failed"
+   ],
+   [
+    273,
+    0,
+    "passed"
+   ],
+   [
+    275,
+    0,
+    "passed"
+   ],
+   [
+    276,
+    0,
+    "passed"
+   ],
+   [
+    279,
+    0,
+    "failed"
+   ],
+   [
+    279,
+    1,
+    "passed"
+   ],
+   [
+    281,
+    0,
+    "passed"
+   ],
+   [
+    282,
+    0,
+    "passed"
+   ],
+   [
+    284,
+    0,
+    "failed"
+   ],
+   [
+    284,
+    1,
+    "passed"
+   ],
+   [
+    286,
+    0,
+    "passed"
+   ],
+   [
+    289,
+    0,
+    "passed"
+   ],
+   [
+    291,
+    0,
+    "passed"
+   ],
+   [
+    292,
+    0,
+    "passed"
+   ],
+   [
+    294,
+    0,
+    "passed"
+   ],
+   [
+    297,
+    0,
+    "failed"
+   ],
+   [
+    297,
+    1,
+    "passed"
+   ],
+   [
+    298,
+    0,
+    "passed"
+   ],
+   [
+    300,
+    0,
+    "passed"
+   ],
+   [
+    302,
+    0,
+    "failed"
+   ],
+   [
+    302,
+    1,
+    "passed"
+   ],
+   [
+    305,
+    0,
+    "passed"
+   ],
+   [
+    307,
+    0,
+    "failed"
+   ],
+   [
+    307,
+    1,
+    "failed"
+   ],
+   [
+    308,
+    0,
+    "failed"
+   ],
+   [
+    308,
+    1,
+    "passed"
+   ],
+   [
+    310,
+    0,
+    "passed"
+   ],
+   [
+    312,
+    0,
+    "passed"
+   ],
+   [
+    315,
+    0,
+    "failed"
+   ],
+   [
+    315,
+    1,
+    "failed"
+   ],
+   [
+    316,
+    0,
+    "failed"
+   ],
+   [
+    316,
+    1,
+    "failed"
+   ],
+   [
+    318,
+    0,
+    "failed"
+   ],
+   [
+    318,
+    1,
+    "passed"
+   ],
+   [
+    321,
+    0,
+    "failed"
+   ],
+   [
+    321,
+    1,
+    "passed"
+   ],
+   [
+    322,
+    0,
+    "passed"
+   ],
+   [
+    324,
+    0,
+    "passed"
+   ],
+   [
+    327,
+    0,
+    "passed"
+   ],
+   [
+    328,
+    0,
+    "passed"
+   ],
+   [
+    331,
+    0,
+    "failed"
+   ],
+   [
+    331,
+    1,
+    "passed"
+   ],
+   [
+    333,
+    0,
+    "passed"
+   ]
+  ]
+ },
+ {
   "key": "tests.test_settings.test_default_currency [PST]",
   "status": "flaky",
   "severity": "critical",
-  "observations": 237,
-  "failures": 73,
-  "flaky_observations": 237,
-  "flaky_failures": 73,
-  "failure_rate": 0.308,
-  "flips": 145,
-  "retry_flakes": 73,
-  "main_failures": 72,
+  "observations": 239,
+  "failures": 74,
+  "flaky_observations": 239,
+  "flaky_failures": 74,
+  "failure_rate": 0.3096,
+  "flips": 147,
+  "retry_flakes": 74,
+  "main_failures": 73,
   "active": true,
   "flaky_fingerprints": [
    "985c82514726e65c6465"
@@ -8956,7 +8979,8 @@
    324,
    327,
    328,
-   331
+   331,
+   333
   ],
   "first_flaky_failure": {
    "index": 4,
@@ -8989,26 +9013,26 @@
   "passes_since_fix": 0,
   "passes_needed": 0,
   "last_failure": {
-   "index": 331,
-   "sha": "2f7ecd8284e76d7f842fb38fcf7d7af7e5e61fdb",
-   "timestamp": "2026-12-20T12:32:58Z",
-   "event": "pull_request",
-   "ref": "refs/pull/1/merge",
-   "pr_number": 1,
-   "merged_pr": null,
-   "run_id": "50625605863",
+   "index": 333,
+   "sha": "117bb77d6e9d003a9a597691e56cc76b91a10ae8",
+   "timestamp": "2026-12-20T12:37:34Z",
+   "event": "push",
+   "ref": "refs/heads/main",
+   "pr_number": null,
+   "merged_pr": 1,
+   "run_id": "50626071030",
    "run_attempt": 1,
    "environment": "PST"
   },
   "last_seen": {
-   "index": 331,
-   "sha": "2f7ecd8284e76d7f842fb38fcf7d7af7e5e61fdb",
-   "timestamp": "2026-12-20T12:32:58Z",
-   "event": "pull_request",
-   "ref": "refs/pull/1/merge",
-   "pr_number": 1,
-   "merged_pr": null,
-   "run_id": "50625605863",
+   "index": 333,
+   "sha": "117bb77d6e9d003a9a597691e56cc76b91a10ae8",
+   "timestamp": "2026-12-20T12:37:34Z",
+   "event": "push",
+   "ref": "refs/heads/main",
+   "pr_number": null,
+   "merged_pr": 1,
+   "run_id": "50626071030",
    "run_attempt": 1,
    "environment": "PST"
   },
@@ -10195,6 +10219,16 @@
    ],
    [
     331,
+    1,
+    "passed"
+   ],
+   [
+    333,
+    0,
+    "failed"
+   ],
+   [
+    333,
     1,
     "passed"
    ]
@@ -12889,12 +12923,12 @@
   "key": "tests.test_bank.test_concurrent_deposits_are_not_lost [PST]",
   "status": "flaky",
   "severity": "critical",
-  "observations": 203,
+  "observations": 204,
   "failures": 55,
-  "flaky_observations": 203,
+  "flaky_observations": 204,
   "flaky_failures": 55,
-  "failure_rate": 0.2709,
-  "flips": 67,
+  "failure_rate": 0.2696,
+  "flips": 68,
   "retry_flakes": 23,
   "main_failures": 38,
   "active": true,
@@ -13065,7 +13099,8 @@
    324,
    327,
    328,
-   331
+   331,
+   333
   ],
   "first_flaky_failure": {
    "index": 8,
@@ -13110,14 +13145,14 @@
    "environment": "PST"
   },
   "last_seen": {
-   "index": 331,
-   "sha": "2f7ecd8284e76d7f842fb38fcf7d7af7e5e61fdb",
-   "timestamp": "2026-12-20T12:32:58Z",
-   "event": "pull_request",
-   "ref": "refs/pull/1/merge",
-   "pr_number": 1,
-   "merged_pr": null,
-   "run_id": "50625605863",
+   "index": 333,
+   "sha": "117bb77d6e9d003a9a597691e56cc76b91a10ae8",
+   "timestamp": "2026-12-20T12:37:34Z",
+   "event": "push",
+   "ref": "refs/heads/main",
+   "pr_number": null,
+   "merged_pr": 1,
+   "run_id": "50626071030",
    "run_attempt": 1,
    "environment": "PST"
   },
@@ -14136,6 +14171,11 @@
     331,
     1,
     "failed"
+   ],
+   [
+    333,
+    0,
+    "passed"
    ]
   ]
  },
@@ -15368,11 +15408,11 @@
   "key": "tests.test_storage.test_write_and_read_back [PST]",
   "status": "flaky",
   "severity": "critical",
-  "observations": 192,
+  "observations": 193,
   "failures": 34,
-  "flaky_observations": 192,
+  "flaky_observations": 193,
   "flaky_failures": 34,
-  "failure_rate": 0.1771,
+  "failure_rate": 0.1762,
   "flips": 54,
   "retry_flakes": 22,
   "main_failures": 28,
@@ -15544,7 +15584,8 @@
    324,
    327,
    328,
-   331
+   331,
+   333
   ],
   "first_flaky_failure": {
    "index": 61,
@@ -15589,14 +15630,14 @@
    "environment": "PST"
   },
   "last_seen": {
-   "index": 331,
-   "sha": "2f7ecd8284e76d7f842fb38fcf7d7af7e5e61fdb",
-   "timestamp": "2026-12-20T12:32:58Z",
-   "event": "pull_request",
-   "ref": "refs/pull/1/merge",
-   "pr_number": 1,
-   "merged_pr": null,
-   "run_id": "50625605863",
+   "index": 333,
+   "sha": "117bb77d6e9d003a9a597691e56cc76b91a10ae8",
+   "timestamp": "2026-12-20T12:37:34Z",
+   "event": "push",
+   "ref": "refs/heads/main",
+   "pr_number": null,
+   "merged_pr": 1,
+   "run_id": "50626071030",
    "run_attempt": 1,
    "environment": "PST"
   },
@@ -16560,6 +16601,11 @@
     331,
     0,
     "passed"
+   ],
+   [
+    333,
+    0,
+    "passed"
    ]
   ]
  },
@@ -16567,14 +16613,14 @@
   "key": "tests.test_events.test_replies_in_request_order [PST]",
   "status": "flaky",
   "severity": "critical",
-  "observations": 190,
-  "failures": 32,
-  "flaky_observations": 190,
-  "flaky_failures": 32,
-  "failure_rate": 0.1684,
-  "flips": 50,
-  "retry_flakes": 20,
-  "main_failures": 26,
+  "observations": 192,
+  "failures": 33,
+  "flaky_observations": 192,
+  "flaky_failures": 33,
+  "failure_rate": 0.1719,
+  "flips": 52,
+  "retry_flakes": 21,
+  "main_failures": 27,
   "active": true,
   "flaky_fingerprints": [
    "56aa8950897fd8cb7e48"
@@ -16743,7 +16789,8 @@
    324,
    327,
    328,
-   331
+   331,
+   333
   ],
   "first_flaky_failure": {
    "index": 16,
@@ -16776,26 +16823,26 @@
   "passes_since_fix": 0,
   "passes_needed": 0,
   "last_failure": {
-   "index": 298,
-   "sha": "2fc446bcac17a2b694f5bf3c6da32bbe4283df63",
-   "timestamp": "2026-12-16T17:12:51Z",
-   "event": "schedule",
+   "index": 333,
+   "sha": "117bb77d6e9d003a9a597691e56cc76b91a10ae8",
+   "timestamp": "2026-12-20T12:37:34Z",
+   "event": "push",
    "ref": "refs/heads/main",
    "pr_number": null,
-   "merged_pr": null,
-   "run_id": "49856067637",
+   "merged_pr": 1,
+   "run_id": "50626071030",
    "run_attempt": 1,
    "environment": "PST"
   },
   "last_seen": {
-   "index": 331,
-   "sha": "2f7ecd8284e76d7f842fb38fcf7d7af7e5e61fdb",
-   "timestamp": "2026-12-20T12:32:58Z",
-   "event": "pull_request",
-   "ref": "refs/pull/1/merge",
-   "pr_number": 1,
-   "merged_pr": null,
-   "run_id": "50625605863",
+   "index": 333,
+   "sha": "117bb77d6e9d003a9a597691e56cc76b91a10ae8",
+   "timestamp": "2026-12-20T12:37:34Z",
+   "event": "push",
+   "ref": "refs/heads/main",
+   "pr_number": null,
+   "merged_pr": 1,
+   "run_id": "50626071030",
    "run_attempt": 1,
    "environment": "PST"
   },
@@ -17749,6 +17796,16 @@
     331,
     0,
     "passed"
+   ],
+   [
+    333,
+    0,
+    "failed"
+   ],
+   [
+    333,
+    1,
+    "passed"
    ]
   ]
  },
@@ -17756,11 +17813,11 @@
   "key": "tests.test_cluster.test_map_across_nodes [PST]",
   "status": "flaky",
   "severity": "critical",
-  "observations": 183,
+  "observations": 184,
   "failures": 23,
-  "flaky_observations": 183,
+  "flaky_observations": 184,
   "flaky_failures": 23,
-  "failure_rate": 0.1257,
+  "failure_rate": 0.125,
   "flips": 38,
   "retry_flakes": 15,
   "main_failures": 19,
@@ -17932,7 +17989,8 @@
    324,
    327,
    328,
-   331
+   331,
+   333
   ],
   "first_flaky_failure": {
    "index": 28,
@@ -17977,14 +18035,14 @@
    "environment": "PST"
   },
   "last_seen": {
-   "index": 331,
-   "sha": "2f7ecd8284e76d7f842fb38fcf7d7af7e5e61fdb",
-   "timestamp": "2026-12-20T12:32:58Z",
-   "event": "pull_request",
-   "ref": "refs/pull/1/merge",
-   "pr_number": 1,
-   "merged_pr": null,
-   "run_id": "50625605863",
+   "index": 333,
+   "sha": "117bb77d6e9d003a9a597691e56cc76b91a10ae8",
+   "timestamp": "2026-12-20T12:37:34Z",
+   "event": "push",
+   "ref": "refs/heads/main",
+   "pr_number": null,
+   "merged_pr": 1,
+   "run_id": "50626071030",
    "run_attempt": 1,
    "environment": "PST"
   },
@@ -18901,6 +18959,11 @@
    ],
    [
     331,
+    0,
+    "passed"
+   ],
+   [
+    333,
     0,
     "passed"
    ]
@@ -21240,11 +21303,11 @@
   "key": "tests.test_ids.test_ids_are_unique [PST]",
   "status": "flaky",
   "severity": "critical",
-  "observations": 170,
+  "observations": 171,
   "failures": 7,
-  "flaky_observations": 170,
+  "flaky_observations": 171,
   "flaky_failures": 7,
-  "failure_rate": 0.0412,
+  "failure_rate": 0.0409,
   "flips": 12,
   "retry_flakes": 5,
   "main_failures": 6,
@@ -21416,7 +21479,8 @@
    324,
    327,
    328,
-   331
+   331,
+   333
   ],
   "first_flaky_failure": {
    "index": 8,
@@ -21461,14 +21525,14 @@
    "environment": "PST"
   },
   "last_seen": {
-   "index": 331,
-   "sha": "2f7ecd8284e76d7f842fb38fcf7d7af7e5e61fdb",
-   "timestamp": "2026-12-20T12:32:58Z",
-   "event": "pull_request",
-   "ref": "refs/pull/1/merge",
-   "pr_number": 1,
-   "merged_pr": null,
-   "run_id": "50625605863",
+   "index": 333,
+   "sha": "117bb77d6e9d003a9a597691e56cc76b91a10ae8",
+   "timestamp": "2026-12-20T12:37:34Z",
+   "event": "push",
+   "ref": "refs/heads/main",
+   "pr_number": null,
+   "merged_pr": 1,
+   "run_id": "50626071030",
    "run_attempt": 1,
    "environment": "PST"
   },
@@ -22320,6 +22384,11 @@
    ],
    [
     331,
+    0,
+    "passed"
+   ],
+   [
+    333,
     0,
     "passed"
    ]
@@ -23429,11 +23498,11 @@
   "key": "tests.test_timing.test_batch_within_latency_budget [PST]",
   "status": "flaky",
   "severity": "high",
-  "observations": 179,
+  "observations": 180,
   "failures": 15,
-  "flaky_observations": 179,
+  "flaky_observations": 180,
   "flaky_failures": 15,
-  "failure_rate": 0.0838,
+  "failure_rate": 0.0833,
   "flips": 30,
   "retry_flakes": 15,
   "main_failures": 15,
@@ -23605,7 +23674,8 @@
    324,
    327,
    328,
-   331
+   331,
+   333
   ],
   "first_flaky_failure": {
    "index": 8,
@@ -23650,14 +23720,14 @@
    "environment": "PST"
   },
   "last_seen": {
-   "index": 331,
-   "sha": "2f7ecd8284e76d7f842fb38fcf7d7af7e5e61fdb",
-   "timestamp": "2026-12-20T12:32:58Z",
-   "event": "pull_request",
-   "ref": "refs/pull/1/merge",
-   "pr_number": 1,
-   "merged_pr": null,
-   "run_id": "50625605863",
+   "index": 333,
+   "sha": "117bb77d6e9d003a9a597691e56cc76b91a10ae8",
+   "timestamp": "2026-12-20T12:37:34Z",
+   "event": "push",
+   "ref": "refs/heads/main",
+   "pr_number": null,
+   "merged_pr": 1,
+   "run_id": "50626071030",
    "run_attempt": 1,
    "environment": "PST"
   },
@@ -24554,6 +24624,11 @@
    ],
    [
     331,
+    0,
+    "passed"
+   ],
+   [
+    333,
     0,
     "passed"
    ]
@@ -26208,8 +26283,8 @@
   "key": "tests.test_reports.test_report_date_early_morning [PST]",
   "status": "failing",
   "severity": null,
-  "observations": 328,
-  "failures": 328,
+  "observations": 330,
+  "failures": 330,
   "flaky_observations": 0,
   "flaky_failures": 0,
   "failure_rate": 0.0,
@@ -26239,26 +26314,26 @@
   "passes_since_fix": 0,
   "passes_needed": 0,
   "last_failure": {
-   "index": 331,
-   "sha": "2f7ecd8284e76d7f842fb38fcf7d7af7e5e61fdb",
-   "timestamp": "2026-12-20T12:32:58Z",
-   "event": "pull_request",
-   "ref": "refs/pull/1/merge",
-   "pr_number": 1,
-   "merged_pr": null,
-   "run_id": "50625605863",
+   "index": 333,
+   "sha": "117bb77d6e9d003a9a597691e56cc76b91a10ae8",
+   "timestamp": "2026-12-20T12:37:34Z",
+   "event": "push",
+   "ref": "refs/heads/main",
+   "pr_number": null,
+   "merged_pr": 1,
+   "run_id": "50626071030",
    "run_attempt": 1,
    "environment": "PST"
   },
   "last_seen": {
-   "index": 331,
-   "sha": "2f7ecd8284e76d7f842fb38fcf7d7af7e5e61fdb",
-   "timestamp": "2026-12-20T12:32:58Z",
-   "event": "pull_request",
-   "ref": "refs/pull/1/merge",
-   "pr_number": 1,
-   "merged_pr": null,
-   "run_id": "50625605863",
+   "index": 333,
+   "sha": "117bb77d6e9d003a9a597691e56cc76b91a10ae8",
+   "timestamp": "2026-12-20T12:37:34Z",
+   "event": "push",
+   "ref": "refs/heads/main",
+   "pr_number": null,
+   "merged_pr": 1,
+   "run_id": "50626071030",
    "run_attempt": 1,
    "environment": "PST"
   },
@@ -27900,6 +27975,16 @@
    ],
    [
     331,
+    1,
+    "failed"
+   ],
+   [
+    333,
+    0,
+    "failed"
+   ],
+   [
+    333,
     1,
     "failed"
    ]

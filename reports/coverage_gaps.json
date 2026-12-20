@@ -1,16 +1,16 @@
 {
  "available": true,
- "run_index": 332,
+ "run_index": 333,
  "sha": "117bb77d6e9d003a9a597691e56cc76b91a10ae8",
- "percent": 86.83,
+ "percent": 89.68,
  "statements": 281,
- "covered": 244,
+ "covered": 252,
  "threshold": 80.0,
  "baseline": {
-  "run_index": 329,
-  "sha": "2fc446bcac17a2b694f5bf3c6da32bbe4283df63",
-  "percent": 91.1,
-  "delta": -4.27
+  "run_index": 332,
+  "sha": "117bb77d6e9d003a9a597691e56cc76b91a10ae8",
+  "percent": 86.83,
+  "delta": 2.85
  },
  "below_threshold": [
   {
@@ -38,22 +38,6 @@
     [
      21,
      22
-    ]
-   ]
-  },
-  {
-   "file": "lab/service.py",
-   "percent": 68.57,
-   "statements": 35,
-   "covered": 24,
-   "missing": [
-    [
-     35,
-     43
-    ],
-    [
-     50,
-     51
     ]
    ]
   }
